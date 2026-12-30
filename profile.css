@@ -1,0 +1,432 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F7F8FC;
+    color: #263247;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+:root {
+    --navy: #101B35;
+    --gold: #D6AE63;
+    --light: #F7F8FC;
+    --white: #FFFFFF;
+    --text: #263247;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+
+
+header {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 30px 8%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #E0E5EF;
+    font-size: 16px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+
+#intro {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px 35px;
+    align-items: center;
+    background-color: var(--white);
+    margin: 40px auto;
+    padding: 40px;
+    max-width: 1100px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+#intro h2 {
+    grid-column: 1 / -1;
+}
+
+#intro img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid var(--gold);
+}
+
+#intro p {
+    margin-bottom: 0;
+}
+
+
+
+#about {
+    background-color: #EEF1F7;
+    padding: 50px 8%;
+    margin: 30px 0;
+}
+
+#about h3 {
+    border-left: 4px solid var(--gold);
+    padding-left: 12px;
+    margin-top: 25px;
+}
+
+#about p {
+    max-width: 850px;
+}
+
+#about ul {
+    padding-left: 25px;
+}
+
+
+#skills {
+    padding: 50px 8%;
+    background-color: var(--white);
+}
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    margin: 15px 0 30px;
+}
+
+#skills li {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#skills li:hover {
+    background-color: var(--gold);
+    color: var(--navy);
+    transform: translateY(-4px);
+}
+
+
+
+#projects {
+    padding: 50px 8%;
+    background-color: #EEF1F7;
+}
+
+#projects article {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    min-height: 230px;
+    margin: 1%;
+    padding: 25px;
+    background-color: var(--white);
+    border-radius: 12px;
+    border-top: 5px solid var(--gold);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+#projects article:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(16,27,53,0.15);
+}
+
+#projects article h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+/* =========================
+   7. Education Section
+========================= */
+
+#education {
+    padding: 50px 8%;
+    background-color: var(--white);
+}
+
+#education table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    overflow-x: auto;
+}
+
+#education caption {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: var(--navy);
+}
+
+#education th {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 15px;
+}
+
+#education td {
+    padding: 15px;
+    border: 1px solid #D8DCE5;
+    text-align: center;
+}
+
+#education tbody tr:nth-child(even) {
+    background-color: #EEF1F7;
+}
+
+/* =========================
+   8. Contact Section
+========================= */
+
+#contact {
+    padding: 50px 8%;
+    background-color: #EEF1F7;
+}
+
+#contact form {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 12px;
+}
+
+#contact label {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C8CED9;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 5px rgba(214,174,99,0.5);
+}
+
+#contact button {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 13px 28px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact button:hover {
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+#contact > p,
+#contact > ul {
+    text-align: center;
+}
+
+#contact a {
+    color: var(--navy);
+}
+
+/* =========================
+   9. Footer
+========================= */
+
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 8%;
+}
+
+footer p {
+    margin-bottom: 15px;
+}
+
+footer nav ul {
+    margin: 15px 0;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--white);
+}
+
+/* =========================
+   10. Responsive Design
+========================= */
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    #intro {
+        grid-template-columns: 1fr;
+        text-align: center;
+        margin: 20px;
+        padding: 25px;
+    }
+
+    #intro img {
+        width: 200px;
+        height: 200px;
+        margin: auto;
+    }
+
+    #projects article {
+        width: 47%;
+        margin: 1%;
+    }
+
+    #skills ul {
+        gap: 10px;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 375px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    #intro {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    #projects article {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #skills li {
+        padding: 10px 15px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #education,
+    #contact {
+        padding: 30px 15px;
+    }
+
+    #contact form {
+        padding: 20px;
+    }
+
+    #education table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    footer nav ul {
+        flex-direction: column;
+    }
+}
